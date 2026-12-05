@@ -63,7 +63,6 @@ if __name__ == '__main__':
 
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Subió undefined commit(s) a [bert0h-dev/django-erp](https://github.com/bert0h-dev/django-erp)<br>
-2. ⬆️ Subió undefined commit(s) a [bert0h-dev/django-erp](https://github.com/bert0h-dev/django-erp)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ## 📊 Stats
@@ -76,5 +75,5 @@ if __name__ == '__main__':
 
 ---
 <!--RECENT_ACTIVITY:last_update-->
-Ultima actualización: Friday, December 4th, 2026, 1:35:36 PM
+Ultima actualización: Saturday, December 5th, 2026, 1:12:13 PM
 <!--RECENT_ACTIVITY:last_update_end-->
