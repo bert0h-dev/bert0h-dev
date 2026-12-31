@@ -62,10 +62,10 @@ if __name__ == '__main__':
 🔽 Últimos movimientos técnicos:
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Subió undefined commit(s) a [bert0h-dev/medic](https://github.com/bert0h-dev/medic)<br>
-2. ⬆️ Subió undefined commit(s) a [bert0h-dev/medic](https://github.com/bert0h-dev/medic)<br>
-3. ⬆️ Subió undefined commit(s) a [bert0h-dev/medic](https://github.com/bert0h-dev/medic)<br>
-4. ⬆️ Subió undefined commit(s) a [bert0h-dev/medic](https://github.com/bert0h-dev/medic)<br>
+1. 📬 Abrió un pull request [#41](undefined) en [bert0h-dev/camionera](https://github.com/bert0h-dev/camionera)<br>
+2. 📬 Abrió un pull request [#40](undefined) en [bert0h-dev/camionera](https://github.com/bert0h-dev/camionera)<br>
+3. 📬 Abrió un pull request [#28](undefined) en [bert0h-dev/hoteleria](https://github.com/bert0h-dev/hoteleria)<br>
+4. 📬 Abrió un pull request [#27](undefined) en [bert0h-dev/hoteleria](https://github.com/bert0h-dev/hoteleria)<br>
 5. ⬆️ Subió undefined commit(s) a [bert0h-dev/medic](https://github.com/bert0h-dev/medic)<br>
 <!--RECENT_ACTIVITY:end-->
 
@@ -79,5 +79,5 @@ if __name__ == '__main__':
 
 ---
 <!--RECENT_ACTIVITY:last_update-->
-Ultima actualización: Wednesday, December 30th, 2026, 4:14:32 PM
+Ultima actualización: Thursday, December 31st, 2026, 12:42:05 PM
 <!--RECENT_ACTIVITY:last_update_end-->
